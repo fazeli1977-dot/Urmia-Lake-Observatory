@@ -1,6 +1,6 @@
 {
   "schema_version": "3.2.0",
-  "generated_at_utc": "2026-11-24T07:09:33.636542+00:00",
+  "generated_at_utc": "2026-11-30T16:33:12.746730+00:00",
   "lake_name": "Lake Urmia",
   "identifiers": {
     "cdse_clms_station_id": "1300000000142",
@@ -18,21 +18,21 @@
   },
   "current_status": {
     "observation_date": "2026-11-19",
-    "water_level_m_asl": 1269.757,
+    "water_level_m_asl": 1269.75,
     "ecological_target_m_asl": 1274.1,
-    "ecological_deficit_m": 4.343,
-    "estimated_area_km2": 405.42,
-    "estimated_volume_km3": 0.241,
-    "ecological_volume_deficit_km3": 13.209,
-    "trailing_12m_precip_mm": 286.5,
-    "trailing_12m_et0_mm": 1109.4
+    "ecological_deficit_m": 4.35,
+    "estimated_area_km2": 403.36,
+    "estimated_volume_km3": 0.24,
+    "ecological_volume_deficit_km3": 13.21,
+    "trailing_12m_precip_mm": 286.9,
+    "trailing_12m_et0_mm": 1119.2
   },
   "stac_live_catalog": {
-    "checked_at_utc": "2026-11-24T07:08:50.891411+00:00",
+    "checked_at_utc": "2026-11-30T16:33:08.869073+00:00",
     "cdse_clms_wl": {
       "reachable": true,
       "station_id": "1300000000142",
-      "latest_product_id": "c_gls_WL_202611191831_1300000000142_ALTI_V2.2.2_geojson",
+      "latest_product_id": "c_gls_WL_202611191831_1300000000142_ALTI_V2.2.3_geojson",
       "bbox": [
         45.5,
         37.67,
@@ -40,7 +40,7 @@
         37.67
       ],
       "start_datetime": "1992-09-28T22:30:00.000000Z",
-      "odata_href": "https://download.dataspace.copernicus.eu/odata/v1/Products(ad7180f1-4e1e-41cf-96c6-c172271c4606)/Nodes(c_gls_WL_202611191831_1300000000142_ALTI_V2.2.2_geojson)/Nodes(c_gls_WL_202611191831_1300000000142_ALTI_V2.2.2.json)/$value",
+      "odata_href": "https://download.dataspace.copernicus.eu/odata/v1/Products(302fbc13-7497-4ebe-961e-7867edf1069d)/Nodes(c_gls_WL_202611191831_1300000000142_ALTI_V2.2.3_geojson)/Nodes(c_gls_WL_202611191831_1300000000142_ALTI_V2.2.3.json)/$value",
       "requires_oidc_auth": true,
       "recent_products_count": 3
     },
@@ -49,7 +49,7 @@
       "item_id": "L_urmia@hysope2:5f34e157-1477-32c3-b2f9-b4d0b990e991:V1",
       "start_datetime": "1992-09-28T22:30:00Z",
       "end_datetime": "2026-11-19T18:31:00Z",
-      "updated_datetime": "2026-11-23T12:32:29.530834Z",
+      "updated_datetime": "2026-11-24T12:32:57.823827Z",
       "asset_href": "https://hydroweb.next.theia-land.fr/api/v1/rs-catalog/downloads/URN:FEATURE:DATA:hysope2:5f34e157-1477-32c3-b2f9-b4d0b990e991:V1/files/6ac91626b74bf54ffebfca76e74bebb6?scope=hysope2"
     }
   },
@@ -410,16 +410,16 @@
     },
     {
       "date": "2026-11-15",
-      "water_level_m": 1269.757,
-      "area_km2": 405.42,
-      "volume_km3": 0.241,
+      "water_level_m": 1269.75,
+      "area_km2": 403.36,
+      "volume_km3": 0.24,
       "source": "calibrated_hypsometric_era5_balance"
     },
     {
       "date": "2026-11-19",
-      "water_level_m": 1269.757,
-      "area_km2": 405.42,
-      "volume_km3": 0.241,
+      "water_level_m": 1269.75,
+      "area_km2": 403.36,
+      "volume_km3": 0.24,
       "source": "calibrated_hypsometric_era5_at_stac_overpass"
     }
   ],
@@ -428,9 +428,9 @@
       {
         "month": "2024-09",
         "precip_mm": 1.5,
-        "et0_mm": 77.9,
-        "net_water_flux_mm": -76.4,
-        "temp_mean_c": 11.88
+        "et0_mm": 50.7,
+        "net_water_flux_mm": -49.2,
+        "temp_mean_c": 10.47
       },
       {
         "month": "2024-10",
@@ -609,49 +609,13 @@
       },
       {
         "month": "2026-11",
-        "precip_mm": 10.9,
-        "et0_mm": 26.4,
-        "net_water_flux_mm": -15.5,
-        "temp_mean_c": 1.92
+        "precip_mm": 11.3,
+        "et0_mm": 36.2,
+        "net_water_flux_mm": -24.9,
+        "temp_mean_c": 2.27
       }
     ],
     "daily_tail_30d": [
-      {
-        "date": "2026-10-21",
-        "temp_mean_c": 8.4,
-        "precip_mm": 0.3,
-        "et0_mm": 2.22
-      },
-      {
-        "date": "2026-10-22",
-        "temp_mean_c": 8.4,
-        "precip_mm": 0.0,
-        "et0_mm": 2.32
-      },
-      {
-        "date": "2026-10-23",
-        "temp_mean_c": 7.6,
-        "precip_mm": 0.0,
-        "et0_mm": 2.13
-      },
-      {
-        "date": "2026-10-24",
-        "temp_mean_c": 7.7,
-        "precip_mm": 0.0,
-        "et0_mm": 2.14
-      },
-      {
-        "date": "2026-10-25",
-        "temp_mean_c": 7.0,
-        "precip_mm": 0.1,
-        "et0_mm": 2.02
-      },
-      {
-        "date": "2026-10-26",
-        "temp_mean_c": 6.8,
-        "precip_mm": 0.0,
-        "et0_mm": 1.92
-      },
       {
         "date": "2026-10-27",
         "temp_mean_c": 7.9,
@@ -795,6 +759,42 @@
         "temp_mean_c": 2.2,
         "precip_mm": 1.2,
         "et0_mm": 1.34
+      },
+      {
+        "date": "2026-11-20",
+        "temp_mean_c": 3.2,
+        "precip_mm": 0.0,
+        "et0_mm": 1.54
+      },
+      {
+        "date": "2026-11-21",
+        "temp_mean_c": 3.4,
+        "precip_mm": 0.0,
+        "et0_mm": 1.52
+      },
+      {
+        "date": "2026-11-22",
+        "temp_mean_c": 3.8,
+        "precip_mm": 0.1,
+        "et0_mm": 1.6
+      },
+      {
+        "date": "2026-11-23",
+        "temp_mean_c": 2.7,
+        "precip_mm": 0.0,
+        "et0_mm": 1.4
+      },
+      {
+        "date": "2026-11-24",
+        "temp_mean_c": 3.9,
+        "precip_mm": 0.0,
+        "et0_mm": 2.0
+      },
+      {
+        "date": "2026-11-25",
+        "temp_mean_c": 3.3,
+        "precip_mm": 0.3,
+        "et0_mm": 1.76
       }
     ]
   }

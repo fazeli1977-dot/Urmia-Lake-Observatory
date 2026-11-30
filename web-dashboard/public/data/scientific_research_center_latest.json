@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-24T14:12:24Z",
+  "generated_at_utc": "2026-11-30T16:33:12Z",
   "schema_version": "7.0.0",
   "decision_support": {
     "metadata": {
@@ -7,7 +7,7 @@
       "source_url": "https://hydroweb.next.theia-land.fr/ | https://cds.climate.copernicus.eu/",
       "data_category": "Derived Indicators & Indirect Estimates",
       "observation_date": "2026-11-19",
-      "retrieved_at_utc": "2026-11-24T14:12:24Z",
+      "retrieved_at_utc": "2026-11-30T16:33:12Z",
       "extraction_method": "Non-parametric Mann-Kendall, Sen's Slope, Z-Score Anomaly Detection, Same-Month Deseasonalized Comparison & Multi-Period Regime Decomposition",
       "unit": "Meters (m a.s.l.) / km² / km³ / Correlation (r)",
       "version": "ULO-DSS-v7.0",
@@ -19,10 +19,10 @@
     },
     "current_status_synthesis": {
       "latest_observation_date": "2026-11-19",
-      "current_water_level_m": 1269.76,
+      "current_water_level_m": 1269.75,
       "ecological_target_level_m": 1274.1,
-      "ecological_deficit_m": 4.34,
-      "current_area_km2": 405.4,
+      "ecological_deficit_m": 4.35,
+      "current_area_km2": 403.4,
       "current_volume_km3": 0.24,
       "z_score_anomaly": -0.53,
       "anomaly_classification_fa": "ناهنجاری منفی شدید (تثبیت در کف بحرانی هیپسومتری کاسه دریاچه)",
@@ -41,8 +41,8 @@
         "mean_level_m": 1270.85,
         "min_level_m": 1269.75,
         "max_level_m": 1278.38,
-        "net_change_m": -8.62,
-        "mean_area_km2": 1448.8,
+        "net_change_m": -8.63,
+        "mean_area_km2": 1448.7,
         "regime_fa": "افت شدید تراز و پسرفت خط ساحلی",
         "regime_en": "Rapid Recession & Storage Depletion"
       },
@@ -55,8 +55,8 @@
         "mean_level_m": 1270.5,
         "min_level_m": 1269.75,
         "max_level_m": 1275.42,
-        "net_change_m": -5.09,
-        "mean_area_km2": 1226.5,
+        "net_change_m": -5.1,
+        "mean_area_km2": 1226.4,
         "regime_fa": "افت شدید تراز و پسرفت خط ساحلی",
         "regime_en": "Rapid Recession & Storage Depletion"
       },
@@ -69,8 +69,8 @@
         "mean_level_m": 1270.26,
         "min_level_m": 1269.75,
         "max_level_m": 1273.8,
-        "net_change_m": -4.04,
-        "mean_area_km2": 1028.1,
+        "net_change_m": -4.05,
+        "mean_area_km2": 1028.0,
         "regime_fa": "افت شدید تراز و پسرفت خط ساحلی",
         "regime_en": "Rapid Recession & Storage Depletion"
       },
@@ -83,8 +83,8 @@
         "mean_level_m": 1270.17,
         "min_level_m": 1269.75,
         "max_level_m": 1272.05,
-        "net_change_m": -2.29,
-        "mean_area_km2": 936.0,
+        "net_change_m": -2.3,
+        "mean_area_km2": 935.9,
         "regime_fa": "افت شدید تراز و پسرفت خط ساحلی",
         "regime_en": "Rapid Recession & Storage Depletion"
       },
@@ -97,8 +97,8 @@
         "mean_level_m": 1270.11,
         "min_level_m": 1269.75,
         "max_level_m": 1271.92,
-        "net_change_m": -0.32,
-        "mean_area_km2": 850.2,
+        "net_change_m": -0.33,
+        "mean_area_km2": 850.1,
         "regime_fa": "نوسان در تراز بحرانی کف کاسه",
         "regime_en": "Low-Stage Quasi-Equilibrium / Critical Floor"
       },
@@ -250,8 +250,8 @@
         "earliest_year": 2024,
         "earliest_level_m": 1270.04,
         "latest_year": 2026,
-        "latest_level_m": 1269.76,
-        "interannual_delta_m": -0.28
+        "latest_level_m": 1269.75,
+        "interannual_delta_m": -0.29
       },
       {
         "month_number": 12,
@@ -397,8 +397,8 @@
       "source_name": "GBIF REST API v1 + Ramsar Sites Information Service (RSIS) + UNESCO MAB Registry",
       "source_url": "https://www.gbif.org/ | https://rsis.ramsar.org/ris/38 | https://www.unesco.org/en/mab",
       "data_category": "Ground Observations & Derived Ecological Indicators",
-      "observation_date": "2026-11-24",
-      "retrieved_at_utc": "2026-11-24T14:12:24Z",
+      "observation_date": "2026-11-30",
+      "retrieved_at_utc": "2026-11-30T16:33:12Z",
       "extraction_method": "Live GBIF geo-bounding-box query (36.5..38.5N, 44.5..47.0E) + official Ramsar Site #38 & UNESCO Biosphere Reserve metadata cross-referenced with current lake stage",
       "unit": "Occurrence Records / Species Count / Salinity Threshold (g/L)",
       "version": "GBIF-v1 / RSIS-Site-38",
@@ -410,7 +410,7 @@
     },
     "gbif_summary": {
       "query_bbox": "36.5°N – 38.5°N, 44.5°E – 47.0°E",
-      "total_occurrences_in_basin": 27032,
+      "total_occurrences_in_basin": 27177,
       "sampled_unique_species_count": 114,
       "class_breakdown": {
         "Insecta": 9,
@@ -680,7 +680,7 @@
       "source_url": "https://openalex.org/ | https://www.crossref.org/",
       "data_category": "Ground Observations & Peer-Reviewed Literature Corpus",
       "observation_coverage": "1975–2026 Peer-Reviewed Publications",
-      "retrieved_at_utc": "2026-11-24T14:12:24Z",
+      "retrieved_at_utc": "2026-11-30T16:33:12Z",
       "extraction_method": "Automated REST API query (search='Lake Urmia') + inverted-index abstract reconstruction + DOI verification",
       "unit": "Publications / Citations",
       "version": "OpenAlex-v1 / Crossref-REST-v1",
@@ -695,8 +695,8 @@
       "drought_desiccation": 2,
       "remote_sensing": 1,
       "ecology_biodiversity": 6,
-      "climate": 5,
-      "soil_salinity_dust": 5,
+      "climate": 4,
+      "soil_salinity_dust": 6,
       "hydrology": 5
     },
     "publications": [
@@ -725,7 +725,7 @@
         "key_finding_en": "Severe surface inflow reductions combined with persistent drought drove lake elevation well below the 1274.1 m ecological threshold.",
         "catalog_source": "OpenAlex / Crossref Verified DOI",
         "catalog_url": "https://doi.org/10.1016/j.jglr.2014.12.007",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "doi-10.3390/rs9060607",
@@ -752,7 +752,7 @@
         "key_finding_en": "Due to the flat southern bathymetry, small elevation drops at low stages expose thousands of square kilometers of salt playa.",
         "catalog_source": "OpenAlex / Crossref Verified DOI",
         "catalog_url": "https://doi.org/10.1002/2014WR016240",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "https://openalex.org/W2164528141",
@@ -778,7 +778,7 @@
         "key_finding_en": "Salinity exceeding 240 g/L and water levels below 1274.1 m severely constrain Artemia reproduction and migratory waterbird foraging.",
         "catalog_source": "OpenAlex REST API",
         "catalog_url": "https://api.openalex.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "doi-10.1016/j.jglr.2011.12.011",
@@ -805,7 +805,7 @@
         "key_finding_en": "Hypersalinity above 240–300 g/L halts ovoviviparous reproduction of Artemia urmiana, disrupting migratory waterbird trophic chains.",
         "catalog_source": "Crossref / DOI Registry",
         "catalog_url": "https://www.crossref.org",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "https://openalex.org/W2998797157",
@@ -821,7 +821,7 @@
         "venue": "Scientific Reports",
         "doi": "10.1038/s41598-019-57150-y",
         "legal_url": "https://www.nature.com/articles/s41598-019-57150-y.pdf",
-        "cited_by_count": 205,
+        "cited_by_count": 204,
         "is_open_access": true,
         "publication_type": "article",
         "domain_id": "ecology_biodiversity",
@@ -834,7 +834,7 @@
         "key_finding_en": "Salinity exceeding 240 g/L and water levels below 1274.1 m severely constrain Artemia reproduction and migratory waterbird foraging.",
         "catalog_source": "OpenAlex REST API",
         "catalog_url": "https://api.openalex.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "https://openalex.org/W2551824320",
@@ -849,8 +849,8 @@
         "year": 2016,
         "venue": "Journal of Great Lakes Research",
         "doi": "10.1016/j.jglr.2016.07.033",
-        "legal_url": "http://pure.iiasa.ac.at/id/eprint/13926/1/Impacts%20of%20climate%20change%20and%20water%20resources%20development%20on%20the%20declining%20inflow%20into%20Iran%27s%20Urmia%20Lake.pdf",
-        "cited_by_count": 174,
+        "legal_url": "https://pure.iiasa.ac.at/id/eprint/13926/1/Impacts%20of%20climate%20change%20and%20water%20resources%20development%20on%20the%20declining%20inflow%20into%20Iran%27s%20Urmia%20Lake.pdf",
+        "cited_by_count": 175,
         "is_open_access": true,
         "publication_type": "article",
         "domain_id": "climate",
@@ -863,7 +863,7 @@
         "key_finding_en": "Rising air temperatures and atmospheric evaporative demand (ET0) compound precipitation deficits across the basin.",
         "catalog_source": "OpenAlex REST API",
         "catalog_url": "https://api.openalex.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "https://openalex.org/W2035393773",
@@ -878,7 +878,7 @@
         "venue": "Journal of Great Lakes Research",
         "doi": "10.1016/j.jglr.2010.06.004",
         "legal_url": "https://doi.org/10.1016/j.jglr.2010.06.004",
-        "cited_by_count": 159,
+        "cited_by_count": 156,
         "is_open_access": false,
         "publication_type": "article",
         "domain_id": "ecology_biodiversity",
@@ -891,7 +891,7 @@
         "key_finding_en": "Salinity exceeding 240 g/L and water levels below 1274.1 m severely constrain Artemia reproduction and migratory waterbird foraging.",
         "catalog_source": "OpenAlex REST API",
         "catalog_url": "https://api.openalex.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "https://openalex.org/W2007214666",
@@ -904,7 +904,7 @@
         "venue": "International Journal of Environmental Studies",
         "doi": "10.1080/00207230701238416",
         "legal_url": "https://doi.org/10.1080/00207230701238416",
-        "cited_by_count": 136,
+        "cited_by_count": 134,
         "is_open_access": false,
         "publication_type": "article",
         "domain_id": "ecology_biodiversity",
@@ -917,7 +917,7 @@
         "key_finding_en": "Salinity exceeding 240 g/L and water levels below 1274.1 m severely constrain Artemia reproduction and migratory waterbird foraging.",
         "catalog_source": "OpenAlex REST API",
         "catalog_url": "https://api.openalex.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "https://openalex.org/W3013684001",
@@ -931,7 +931,7 @@
         "venue": "GeoJournal",
         "doi": "10.1007/s10708-020-10180-w",
         "legal_url": "https://link.springer.com/content/pdf/10.1007/s10708-020-10180-w.pdf",
-        "cited_by_count": 113,
+        "cited_by_count": 112,
         "is_open_access": true,
         "publication_type": "article",
         "domain_id": "soil_salinity_dust",
@@ -944,7 +944,7 @@
         "key_finding_en": "Exposed salt crusts in the southern and eastern playas act as primary emission sources for saline aerosols affecting surrounding croplands.",
         "catalog_source": "OpenAlex REST API",
         "catalog_url": "https://api.openalex.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "https://openalex.org/W2183242090",
@@ -973,7 +973,7 @@
         "key_finding_en": "Exposed salt crusts in the southern and eastern playas act as primary emission sources for saline aerosols affecting surrounding croplands.",
         "catalog_source": "OpenAlex REST API",
         "catalog_url": "https://api.openalex.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "https://openalex.org/W4223567878",
@@ -1002,7 +1002,7 @@
         "key_finding_en": "Salinity exceeding 240 g/L and water levels below 1274.1 m severely constrain Artemia reproduction and migratory waterbird foraging.",
         "catalog_source": "OpenAlex REST API",
         "catalog_url": "https://api.openalex.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1016/j.jhydrol.2021.126032",
@@ -1028,7 +1028,7 @@
         "key_finding_en": "Exposed salt crusts in the southern and eastern playas act as primary emission sources for saline aerosols affecting surrounding croplands.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1016/j.ejrh.2021.100812",
@@ -1057,7 +1057,7 @@
         "key_finding_en": "Lake level decline reflects the coupled impact of meteorological droughts and reduced surface runoff inflow across the watershed.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1016/j.jhydrol.2022.127878",
@@ -1083,7 +1083,7 @@
         "key_finding_en": "Lake level decline reflects the coupled impact of meteorological droughts and reduced surface runoff inflow across the watershed.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.3390/hydrology11120209",
@@ -1112,7 +1112,7 @@
         "key_finding_en": "Exposed salt crusts in the southern and eastern playas act as primary emission sources for saline aerosols affecting surrounding croplands.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1016/j.ejrh.2025.102476",
@@ -1139,7 +1139,7 @@
         "key_finding_en": "Rising air temperatures and atmospheric evaporative demand (ET0) compound precipitation deficits across the basin.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1016/j.ejrh.2025.102697",
@@ -1167,7 +1167,7 @@
         "key_finding_en": "Lake level decline reflects the coupled impact of meteorological droughts and reduced surface runoff inflow across the watershed.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1016/j.jhydrol.2024.131582",
@@ -1194,7 +1194,33 @@
         "key_finding_en": "Lake level decline reflects the coupled impact of meteorological droughts and reduced surface runoff inflow across the watershed.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
+      },
+      {
+        "id": "cr-10.1016/j.catena.2026.110768",
+        "title": "Spatiotemporal dynamics of soil salinity driven by lake desiccation: evidence from 38 years of monitoring around Urmia Lake",
+        "authors": [
+          "Reza Esmaeilnezhad",
+          "Kamran Zeinalzadeh"
+        ],
+        "year": 2027,
+        "venue": "CATENA",
+        "doi": "10.1016/j.catena.2026.110768",
+        "legal_url": "https://doi.org/10.1016/j.catena.2026.110768",
+        "cited_by_count": 0,
+        "is_open_access": false,
+        "publication_type": "article",
+        "domain_id": "soil_salinity_dust",
+        "domain_label_fa": "خاک، شوری و گردوغبار نمکی",
+        "domain_label_en": "Soil, Salinity & Salt Dust",
+        "abstract": "Verified DOI publication registered in Crossref examining Spatiotemporal dynamics of soil salinity driven by lake desiccation: evidence from 38 years of monitoring around Urmia Lake.",
+        "method_fa": "پایش هیدروبیولوژیک، سنجش شوری فوق‌اشباع و ارزیابی آستانه تحمل اکولوژیک آرتمیا اورمیانا",
+        "method_en": "Hydrobiological monitoring, hypersaline brine assay & Artemia urmiana threshold modeling",
+        "key_finding_fa": "پسترهای نمکی خشک‌شده در نیمه جنوبی و شرقی کانون اصلی خیزش ذرات نمکی و تهدید خاک‌های کشاورزی پیرامون هستند.",
+        "key_finding_en": "Exposed salt crusts in the southern and eastern playas act as primary emission sources for saline aerosols affecting surrounding croplands.",
+        "catalog_source": "Crossref REST API",
+        "catalog_url": "https://api.crossref.org/works",
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1016/j.ejrh.2026.103910",
@@ -1221,34 +1247,7 @@
         "key_finding_en": "Exposed salt crusts in the southern and eastern playas act as primary emission sources for saline aerosols affecting surrounding croplands.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
-      },
-      {
-        "id": "cr-10.1007/s40808-025-02697-1",
-        "title": "Climate change impacts on the water footprint of horticultural and agronomic crops in the Lake Urmia basin",
-        "authors": [
-          "Majid Montaseri",
-          "Negar Rasouli Majd",
-          "Babak Amirataee"
-        ],
-        "year": 2025,
-        "venue": "Modeling Earth Systems and Environment",
-        "doi": "10.1007/s40808-025-02697-1",
-        "legal_url": "https://doi.org/10.1007/s40808-025-02697-1",
-        "cited_by_count": 0,
-        "is_open_access": false,
-        "publication_type": "article",
-        "domain_id": "climate",
-        "domain_label_fa": "تغییرات اقلیمی و خشکسالی",
-        "domain_label_en": "Climate Change & Drought",
-        "abstract": "Verified DOI publication registered in Crossref examining Climate change impacts on the water footprint of horticultural and agronomic crops in the Lake Urmia basin.",
-        "method_fa": "تحلیل آماری روند اقلیمی، شاخص‌های خشکسالی (SPI/SPEI) و آزمون ناپارامتریک Mann-Kendall",
-        "method_en": "Climatic trend statistics, drought indices (SPI/SPEI) & non-parametric Mann-Kendall testing",
-        "key_finding_fa": "افزایش دما و تقاضای تبخیری جو (ET0) در کنار نوسانات بارش، تنش بیلان آبی حوضه را تشدید کرده است.",
-        "key_finding_en": "Rising air temperatures and atmospheric evaporative demand (ET0) compound precipitation deficits across the basin.",
-        "catalog_source": "Crossref REST API",
-        "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.5194/hess-2024-48",
@@ -1275,7 +1274,7 @@
         "key_finding_en": "Rising air temperatures and atmospheric evaporative demand (ET0) compound precipitation deficits across the basin.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.5194/hess-2024-48-supplement",
@@ -1302,7 +1301,7 @@
         "key_finding_en": "Rising air temperatures and atmospheric evaporative demand (ET0) compound precipitation deficits across the basin.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1007/springerreference_43237",
@@ -1327,7 +1326,7 @@
         "key_finding_en": "Lake level decline reflects the coupled impact of meteorological droughts and reduced surface runoff inflow across the watershed.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       },
       {
         "id": "cr-10.1163/2330-4804_eiro_com_11215",
@@ -1352,7 +1351,7 @@
         "key_finding_en": "Lake level decline reflects the coupled impact of meteorological droughts and reduced surface runoff inflow across the watershed.",
         "catalog_source": "Crossref REST API",
         "catalog_url": "https://api.crossref.org/works",
-        "retrieved_at_utc": "2026-11-24T14:12:24Z"
+        "retrieved_at_utc": "2026-11-30T16:33:12Z"
       }
     ]
   }
