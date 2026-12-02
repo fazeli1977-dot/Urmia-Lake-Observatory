@@ -2,6 +2,8 @@
 
 **An Independent, Bilingual (English LTR / Persian RTL), Open-Science Hydrology, Climate, WebGIS & Decision-Support Platform for Lake Urmia and Its Endorheic Watershed Basin**
 
+ULO brings lake, climate, and ecological information together for researchers and environmental practitioners exploring changes in the basin. It combines source observations with derived indicators and estimates; see [DATA_SOURCES.md](DATA_SOURCES.md) and [SCIENTIFIC_LIMITATIONS.md](SCIENTIFIC_LIMITATIONS.md) before interpreting results. Contributions and scientific feedback are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 [![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Cloudflare_Pages-F38020?style=flat-square)](https://urmia-lake-observatory.pages.dev/)
 [![GitHub Pages Mirror](https://img.shields.io/badge/Live_Mirror-GitHub_Pages-24292F?style=flat-square)](https://fazeli1977-dot.github.io/Urmia-Lake-Observatory/)
 [![QA Suite](https://img.shields.io/badge/QA_Suite-17%2F17_Passed-10B981?style=flat-square)](QA_REPORT.md)
