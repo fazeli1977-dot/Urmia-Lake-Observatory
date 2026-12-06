@@ -89,7 +89,7 @@ export default function ScientificCharts({
           </p>
         </div>
 
-        <div className="ulo-filter-group" role="group" aria-label="Time Window Filter">
+        <div className="ulo-filter-group" role="group" aria-label={isFa ? 'فیلتر بازهٔ زمانی نمودار' : 'Time Window Filter'}>
           {(['ALL', '10Y', '5Y'] as TimeRangeFilter[]).map((key) => {
             const labels: Record<TimeRangeFilter, { fa: string; en: string }> = {
               ALL: { fa: 'کل دوره (۱۹۹۵–۲۰۲۶)', en: 'Full Record (1995–2026)' },
