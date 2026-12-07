@@ -30,5 +30,37 @@
     ],
     "rolled_back_files": [],
     "overall_status": "SUCCESS"
+  },
+  {
+    "run_utc": "2026-12-07T16:38:58Z",
+    "archive_snapshot": "snapshot_20261207_163858",
+    "steps": [
+      {
+        "script": "scripts/run_phase3_sync.py",
+        "status": "OK",
+        "returncode": 0,
+        "tail": "Reference Date        : 2026-12-04\n   Water Level (m a.s.l.): 1269.753 m (Ecological deficit: -4.347 m vs 1274.1 m)\n   Surface Area (est.)   : 404.19 km2\n   Water Volume (est.)   : 0.241 km3 (Deficit: -13.209 km3)\n   Trailing 12m Precip   : 253.9 mm | ET0: 1104.0 mm\n   Timeseries Points     : 43"
+      },
+      {
+        "script": "scripts/sync_dashboard_data.py",
+        "status": "OK",
+        "returncode": 0,
+        "tail": "[SYNC OK] Synced 3/3 datasets to /home/runner/work/Urmia-Lake-Observatory/Urmia-Lake-Observatory/web-dashboard/public/data"
+      },
+      {
+        "script": "scripts/apply_phase7_research_center.py",
+        "status": "OK",
+        "returncode": 0,
+        "tail": "nted in App.tsx.\n[Phase 7] Updating project status & scientific documentation files...\n========================================================================\n[PHASE 7 COMPLETE] Ready for TypeScript & Vite build verification.\n========================================================================"
+      },
+      {
+        "script": "scripts/run_phase9_qa_and_fix.py",
+        "status": "OK",
+        "returncode": 0,
+        "tail": "/Urmia-Lake-Observatory/science-engine/tests/test_phase9_qa_scientific_security.py\n========================================================================\n[PHASE 9 SETUP COMPLETE] Proceeding to pytest & Vite production build.\n========================================================================"
+      }
+    ],
+    "rolled_back_files": [],
+    "overall_status": "SUCCESS"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "schema_version": "3.2.0",
-  "generated_at_utc": "2026-11-30T16:33:12.746730+00:00",
+  "generated_at_utc": "2026-12-07T16:39:00.362440+00:00",
   "lake_name": "Lake Urmia",
   "identifiers": {
     "cdse_clms_station_id": "1300000000142",
@@ -17,22 +17,22 @@
     }
   },
   "current_status": {
-    "observation_date": "2026-11-19",
-    "water_level_m_asl": 1269.75,
+    "observation_date": "2026-12-04",
+    "water_level_m_asl": 1269.753,
     "ecological_target_m_asl": 1274.1,
-    "ecological_deficit_m": 4.35,
-    "estimated_area_km2": 403.36,
-    "estimated_volume_km3": 0.24,
-    "ecological_volume_deficit_km3": 13.21,
-    "trailing_12m_precip_mm": 286.9,
-    "trailing_12m_et0_mm": 1119.2
+    "ecological_deficit_m": 4.347,
+    "estimated_area_km2": 404.19,
+    "estimated_volume_km3": 0.241,
+    "ecological_volume_deficit_km3": 13.209,
+    "trailing_12m_precip_mm": 253.9,
+    "trailing_12m_et0_mm": 1104.0
   },
   "stac_live_catalog": {
-    "checked_at_utc": "2026-11-30T16:33:08.869073+00:00",
+    "checked_at_utc": "2026-12-07T16:38:58.220267+00:00",
     "cdse_clms_wl": {
       "reachable": true,
       "station_id": "1300000000142",
-      "latest_product_id": "c_gls_WL_202611191831_1300000000142_ALTI_V2.2.3_geojson",
+      "latest_product_id": "c_gls_WL_202612040725_1300000000142_ALTI_V2.2.3_geojson",
       "bbox": [
         45.5,
         37.67,
@@ -40,7 +40,7 @@
         37.67
       ],
       "start_datetime": "1992-09-28T22:30:00.000000Z",
-      "odata_href": "https://download.dataspace.copernicus.eu/odata/v1/Products(302fbc13-7497-4ebe-961e-7867edf1069d)/Nodes(c_gls_WL_202611191831_1300000000142_ALTI_V2.2.3_geojson)/Nodes(c_gls_WL_202611191831_1300000000142_ALTI_V2.2.3.json)/$value",
+      "odata_href": "https://download.dataspace.copernicus.eu/odata/v1/Products(d5aec666-33a9-41b5-b725-5e7a625876e1)/Nodes(c_gls_WL_202612040725_1300000000142_ALTI_V2.2.3_geojson)/Nodes(c_gls_WL_202612040725_1300000000142_ALTI_V2.2.3.json)/$value",
       "requires_oidc_auth": true,
       "recent_products_count": 3
     },
@@ -48,9 +48,9 @@
       "reachable": true,
       "item_id": "L_urmia@hysope2:5f34e157-1477-32c3-b2f9-b4d0b990e991:V1",
       "start_datetime": "1992-09-28T22:30:00Z",
-      "end_datetime": "2026-11-19T18:31:00Z",
-      "updated_datetime": "2026-11-24T12:32:57.823827Z",
-      "asset_href": "https://hydroweb.next.theia-land.fr/api/v1/rs-catalog/downloads/URN:FEATURE:DATA:hysope2:5f34e157-1477-32c3-b2f9-b4d0b990e991:V1/files/6ac91626b74bf54ffebfca76e74bebb6?scope=hysope2"
+      "end_datetime": "2026-12-04T07:25:00Z",
+      "updated_datetime": "2026-12-07T12:32:01.520558Z",
+      "asset_href": "https://hydroweb.next.theia-land.fr/api/v1/rs-catalog/downloads/URN:FEATURE:DATA:hysope2:5f34e157-1477-32c3-b2f9-b4d0b990e991:V1/files/4650a01869ffb19291ee747d67f83b20?scope=hysope2"
     }
   },
   "hypsometry_curve": [
@@ -410,16 +410,16 @@
     },
     {
       "date": "2026-11-15",
-      "water_level_m": 1269.75,
-      "area_km2": 403.36,
-      "volume_km3": 0.24,
+      "water_level_m": 1269.753,
+      "area_km2": 404.19,
+      "volume_km3": 0.241,
       "source": "calibrated_hypsometric_era5_balance"
     },
     {
-      "date": "2026-11-19",
-      "water_level_m": 1269.75,
-      "area_km2": 403.36,
-      "volume_km3": 0.24,
+      "date": "2026-12-04",
+      "water_level_m": 1269.753,
+      "area_km2": 404.19,
+      "volume_km3": 0.241,
       "source": "calibrated_hypsometric_era5_at_stac_overpass"
     }
   ],
@@ -427,10 +427,10 @@
     "monthly_summary": [
       {
         "month": "2024-09",
-        "precip_mm": 1.5,
-        "et0_mm": 50.7,
-        "net_water_flux_mm": -49.2,
-        "temp_mean_c": 10.47
+        "precip_mm": 0.0,
+        "et0_mm": 26.9,
+        "net_water_flux_mm": -26.9,
+        "temp_mean_c": 9.8
       },
       {
         "month": "2024-10",
@@ -609,55 +609,20 @@
       },
       {
         "month": "2026-11",
-        "precip_mm": 11.3,
-        "et0_mm": 36.2,
-        "net_water_flux_mm": -24.9,
-        "temp_mean_c": 2.27
+        "precip_mm": 14.0,
+        "et0_mm": 41.6,
+        "net_water_flux_mm": -27.6,
+        "temp_mean_c": 1.88
+      },
+      {
+        "month": "2026-12",
+        "precip_mm": 12.2,
+        "et0_mm": 1.2,
+        "net_water_flux_mm": 11.0,
+        "temp_mean_c": -1.75
       }
     ],
     "daily_tail_30d": [
-      {
-        "date": "2026-10-27",
-        "temp_mean_c": 7.9,
-        "precip_mm": 0.0,
-        "et0_mm": 2.05
-      },
-      {
-        "date": "2026-10-28",
-        "temp_mean_c": 7.8,
-        "precip_mm": 0.0,
-        "et0_mm": 2.01
-      },
-      {
-        "date": "2026-10-29",
-        "temp_mean_c": 6.9,
-        "precip_mm": 1.1,
-        "et0_mm": 1.3
-      },
-      {
-        "date": "2026-10-30",
-        "temp_mean_c": 7.6,
-        "precip_mm": 0.0,
-        "et0_mm": 2.22
-      },
-      {
-        "date": "2026-10-31",
-        "temp_mean_c": 7.4,
-        "precip_mm": 0.0,
-        "et0_mm": 2.06
-      },
-      {
-        "date": "2026-11-01",
-        "temp_mean_c": 6.8,
-        "precip_mm": 0.0,
-        "et0_mm": 1.85
-      },
-      {
-        "date": "2026-11-02",
-        "temp_mean_c": 6.4,
-        "precip_mm": 0.3,
-        "et0_mm": 1.64
-      },
       {
         "date": "2026-11-03",
         "temp_mean_c": 5.9,
@@ -795,6 +760,48 @@
         "temp_mean_c": 3.3,
         "precip_mm": 0.3,
         "et0_mm": 1.76
+      },
+      {
+        "date": "2026-11-26",
+        "temp_mean_c": -0.6,
+        "precip_mm": 0.0,
+        "et0_mm": 1.54
+      },
+      {
+        "date": "2026-11-27",
+        "temp_mean_c": -1.2,
+        "precip_mm": 0.0,
+        "et0_mm": 1.02
+      },
+      {
+        "date": "2026-11-28",
+        "temp_mean_c": -0.3,
+        "precip_mm": 0.0,
+        "et0_mm": 1.08
+      },
+      {
+        "date": "2026-11-29",
+        "temp_mean_c": 0.4,
+        "precip_mm": 2.6,
+        "et0_mm": 0.6
+      },
+      {
+        "date": "2026-11-30",
+        "temp_mean_c": 1.4,
+        "precip_mm": 0.1,
+        "et0_mm": 1.14
+      },
+      {
+        "date": "2026-12-01",
+        "temp_mean_c": -0.9,
+        "precip_mm": 12.1,
+        "et0_mm": 0.47
+      },
+      {
+        "date": "2026-12-02",
+        "temp_mean_c": -2.6,
+        "precip_mm": 0.1,
+        "et0_mm": 0.76
       }
     ]
   }
